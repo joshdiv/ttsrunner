@@ -1,5 +1,5 @@
 > [!NOTE]
-> Download only from this official repository: [github.com/joshdiv/tts-runner](https://github.com/joshdiv/tts-runner).
+> Download only from this official repository: [github.com/joshdiv/ttsrunner](https://github.com/joshdiv/tts-runner).
 
 
 <p align="center">
